@@ -51,6 +51,6 @@ public protocol Logging: Sendable {
     static func error(_ message: String, file: String, function: String, line: Int)
     
     // 참고: 프로토콜 자체에는 #file 등의 기본값을 직접 넣기보다,
-        // 각 메소드의 파라미터로 정의하는 것이 일반적입니다.
-        // 실제 구현체(conforming type)에서 기본값을 제공하게 됩니다.
+    // 각 메소드의 파라미터로 정의하는 것이 일반적
+    // 실제 구현체(conforming type)에서 기본값을 제공
 }

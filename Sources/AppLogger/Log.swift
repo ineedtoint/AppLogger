@@ -20,8 +20,8 @@ import Foundation
 /// ```
 public enum Log {
     
-    /// 실제 로깅 동작을 수행할 타입을 지정합니다.
-    /// 기본적으로 `Logger`를 사용하며, 필요에 따라 다른 타입(예: OSLogLogger)으로 교체할 수 있습니다.
+    /// 실제 로깅 동작을 수행할 타입을 지정
+    /// 기본적으로 `Logger`를 사용하며, 필요에 따라 다른 타입(예: OSLogLogger)으로 교체할 수 있음
     public static let backend: Logging.Type = Logger.self
     
     /// 디버그 수준의 로그 메시지를 기록합니다.
