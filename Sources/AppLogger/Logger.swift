@@ -13,21 +13,21 @@ import SwiftUI
 
 struct Logger: Logging {
     static func debug(_ message: String, file: String = #file, function: String = #function, line: Int = #line) {
-#if DEBUG
+#if DEBUG || SANDBOX
         let fileName = (file as NSString).lastPathComponent
         print("🔍 [DEBUG] [\(fileName):\(line)] \(function) - \(message)")
 #endif
     }
 
     static func info(_ message: String, file: String = #file, function: String = #function, line: Int = #line) {
-#if DEBUG
+#if DEBUG || SANDBOX
         let fileName = (file as NSString).lastPathComponent
         print("ℹ️ [INFO] [\(fileName):\(line)] \(function) - \(message)")
 #endif
     }
     
     static func success(_ message: String, file: String = #file, function: String = #function, line: Int = #line) {
-#if DEBUG
+#if DEBUG || SANDBOX
         let fileName = (file as NSString).lastPathComponent
         print("✅ [SUCCESS] [\(fileName):\(line)] \(function) - \(message)")
 #endif
@@ -35,14 +35,14 @@ struct Logger: Logging {
 
 
     static func warning(_ message: String, file: String = #file, function: String = #function, line: Int = #line) {
-#if DEBUG
+#if DEBUG || SANDBOX
         let fileName = (file as NSString).lastPathComponent
         print("⚠️ [WARNING] [\(fileName):\(line)] \(function) - \(message)")
 #endif
     }
 
     static func error(_ message: String, file: String = #file, function: String = #function, line: Int = #line) {
-#if DEBUG
+#if DEBUG || SANDBOX
         let fileName = (file as NSString).lastPathComponent
         print("❌ [ERROR] [\(fileName):\(line)] \(function) - \(message)")
 #endif
