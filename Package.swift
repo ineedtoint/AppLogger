@@ -12,20 +12,17 @@ let package = Package(
             targets: ["AppLogger"]
         ),
     ],
-    traits: [
-        .trait(
-            name: "Sandbox",
-            description: "샌드박스 기능 활성화"
-        )
-    ],
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
         .target(
             name: "AppLogger",
+            // 이건 임시로만 써야 할 듯 (디버그, 릴리즈 상관없이 다 나옴)
+            /*
             swiftSettings: [
-                .define("SANDBOX", .when(traits: ["Sandbox"]))
+                .define("SANDBOX")
             ]
+             */
         ),
     ]
 )
